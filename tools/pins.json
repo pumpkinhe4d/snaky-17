@@ -1,0 +1,27 @@
+{
+  "official_verifier": "f8820f1322887e7369d7097e68af73be25d2a811",
+  "source_commit": "46856f1e37426281a9fd5d16842522111b473df1",
+  "generator_commit": "dd44b5443b94d0798b24b3cfa8e1c45e39161b53",
+  "generator_git_blob": "0cb37410b4df4db41b595ca648705172cab65825",
+  "upstream_git_blobs": {
+    "Audit.lean": "c56017e47f0fd604266fa72e2d96bbd2e4c9e59e",
+    "LICENSE": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "NOTICE.md": "6fe62c821f48d9a2c5e4180b5792d95f71986f51",
+    "README.md": "f511586ba5845c760937f9f2d96ec70cb42cd33c",
+    "Submission.lean": "b3aa233569c6308aa1727adc18d40dc226c20ea1",
+    "Submission/Bounded.lean": "5e50baab80559a2be65d61bc6da753f81866f214",
+    "Submission/Cards.lean": "4baa3180d8ad8b7bdc26d18401669ba4b5844756",
+    "Submission/CardsSound.lean": "7bbd6de39e61b5a7489692e86f871ad23f041a06",
+    "Submission/Controls.lean": "471ef158d569b4c54549595a5e2d66b91b7e86e3",
+    "Submission/Game.lean": "1fcb0b3f154cd9f40e6ceadff85ae0d426e009f9",
+    "Submission/Plane.lean": "dbe20f15d70f73dd70a10ee0ba2f79497346375d",
+    "Submission/PlaneBound.lean": "d80b0bb3b51d4031eac4f275e98b4de431712bea",
+    "Submission/PlanePolicy.lean": "b73e9a8b216dcf12dddfed37eca7e84524bcf4b3",
+    "Submission/Root18.lean": "eaac30a0c724c16a25e0e8691e5d867bf114ccd9",
+    "Submission/SnakyStatement.lean": "7dfc9131ab858720bd4e60381976116e0d2b4d9c",
+    "lake-manifest.json": "e482097fe44d3d747b31881ad5e329786531be6a",
+    "lakefile.toml": "8a591dbc510e5ceba2e5327d5a48b1958d98f516",
+    "lean-toolchain": "ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5",
+    "verify.sh": "c4b08f6876a2897cd39c68b1bdfe71ccd37d9df1"
+  }
+}
